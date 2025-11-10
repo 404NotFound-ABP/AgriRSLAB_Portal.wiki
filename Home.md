@@ -14,6 +14,9 @@ O AgriRs é uma plataforma Web do Laboratório filiado ao INPE AgriRs, desenvolv
 ### Front-end
 * HTML, CSS, JavaScript.
 
+### Prototipação 
+* Figma 
+
 ## Sprints
 Para desenvolver o projeto de forma organizada e seguindo a metodologia ágil (Srum), o projeto foi dividido por 3 Sprints.
 
