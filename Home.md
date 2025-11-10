@@ -22,4 +22,4 @@ Para desenvolver o projeto de forma organizada e seguindo a metodologia ágil (S
 
 # Instalação do projeto
 
-* [Como instalar o projeto](Instalação)
+* [Como instalar o projeto?](Instalação)
