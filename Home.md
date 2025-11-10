@@ -19,3 +19,7 @@ Para desenvolver o projeto de forma organizada e seguindo a metodologia ágil (S
 * [Sprint 1](Sprint-1)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
+
+# Instalação do projeto
+
+* [Como instalar o projeto](Instalação)
