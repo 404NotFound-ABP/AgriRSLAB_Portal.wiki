@@ -16,4 +16,6 @@ O AgriRs é uma plataforma Web do Laboratório filiado ao INPE AgriRs, desenvolv
 ## Sprints
 Para desenvolver o projeto de forma organizada e seguindo a metodologia ágil (Srum), o projeto foi dividido por 3 Sprints.
 
-
+* [Sprint 1](Sprint-1)
+* [Sprint 2](Sprint-2)
+* [Sprint 3](Sprint-3)
