@@ -1,9 +1,6 @@
 # Pré-requisitos 
 ## O que precisa ter **instalado** na máquina?
 
-!!!ATEÇÃO!!!
-COMO ESTE PROJETO ESTÁ EM DESEVOLVIMENTO **POR FAVOR**, NÃO SIGA ESSAS INSTRUÇÕES PARA NÃO TE CAUSAR DOR DE CABEÇA.
-
 * PostegreeSQL (Banco de dados).
 * Vscode (Front-end e back-end).
 * Node.js ( Back-end ).
